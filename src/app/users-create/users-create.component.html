@@ -1,0 +1,33 @@
+<div class="container-fluid" style="height: 100vh;">
+    <div class="row">
+        <div class="col-xl-12 p-3">
+            <div class="card w-50 mx-auto">
+            <div class="cardheader"> <h4 class="text-center mt-4">Create User</h4></div>
+            <div class="card-body">
+                <form [formGroup]="userForm">
+                <div class="row">
+                    
+                         <div class="col-xl-12">
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Name</label>
+                                <input type="text" class="form-control" formControlName="name" placeholder="Enter name">
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" class="form-control" formControlName="email" placeholder="Enter email">
+                            </div>
+                            <div class="mb-3">
+                                <label for="password" class="form-label">Password</label>
+                                <input type="password" class="form-control" formControlName="password" placeholder="Enter password">
+                            </div>
+                        </div>
+                    
+                </div>
+                </form>
+            </div>
+            <div class="card-footer"></div>
+            <button type="button" class="btn btn-primary float-end" (click)="submit()">Submit</button>
+            </div>
+        </div>
+    </div>
+</div>
